@@ -1,0 +1,35 @@
+*{
+    margin: 0 auto;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-image: url(img/paisagem_zelda_minecraft.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    color: aliceblue;
+    font-family: 'Courier New', Courier, monospace;
+    text-align: left;
+}
+
+.main{
+    width: 60%;
+    padding: 20px;
+    background-color: rgb(92, 46, 243);
+    position: relative;
+    border-radius: 20px;
+    border: 1px;
+}
+
+img{
+    width: 100%;
+    height: auto;
+}
+
+
+h1{
+    padding: 10px;
+}
